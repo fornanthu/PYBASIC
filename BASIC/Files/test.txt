@@ -1,0 +1,2 @@
+START--Overwritten content.
+Appending a new line.INSERTED_TEXT--END

@@ -1,0 +1,6 @@
+pandas
+ipykernel
+numpy
+pandas 
+numpy
+pydantic
